@@ -41,3 +41,10 @@ ls --color=auto
 __vsc_prompt_cmd_original
 ./queries.sh
 ./queries.sh
+__vsc_prompt_cmd_original
+ls --color=auto -l
+pg_dump -cC --inserts -U freecodecamp worldcup > worldcup.sql
+ls --color=auto -la
+ls --color=auto -l
+git init
+git add .
